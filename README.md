@@ -184,5 +184,5 @@ La récursion naïve est simple à exprimer, mais entraîne une répétition imp
 
 ## 10. Auteur
 
-**JUDES**  
+**JUDES et Thierry**  
 INF2171 — Automne 2026

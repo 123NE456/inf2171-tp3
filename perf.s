@@ -417,7 +417,7 @@ afficher_tableau:
     li s1, 0
 
 afficher_tableau_boucle:
-    bgt s1, s2, afficher_tableau_fin
+    bge s1, s2, afficher_tableau_fin
 
     beqz s1, afficher_tableau_valeur
     li a0, 44                  # ','
