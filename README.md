@@ -37,7 +37,7 @@ Le programme calcule les valeurs demandées et mesure le nombre d’instructions
 | `resultats_fibonacci.txt` | Résultats et compteurs d’instructions pour Fibonacci. |
 | `resultats_pell.txt` | Résultats et compteurs d’instructions pour Pell. |
 | `TP3_Comparaison_Finale.xlsx` | Tableaux comparatifs, graphiques et analyse des mesures. |
-| `README.md` | Présentation du projet et instructions d’exécution. |
+| `Conception.md` | Présentation du projet et instructions d’exécution. |
 
 Les fichiers de résultats et le classeur Excel sont les artefacts d’analyse produits à partir des exécutions du programme.
 
@@ -127,7 +127,7 @@ Le nombre d’instructions mesuré correspond à la différence entre les deux l
 Depuis le répertoire contenant `perf.s`, le programme peut être lancé avec :
 
 ```powershell
-java -jar "C:\Users\judes\Downloads\rars-flatlaf.jar" rv64 perf.s
+java -jar rars1_6.jar nc rv64 perf.s
 ```
 
 Sans argument, le programme exécute automatiquement les six valeurs de test :
